@@ -1,3 +1,8 @@
+# Autor: Carlos Ardila
+# Programa: Fundamentos de Programación - UNAD (Fase 5)
+# Descripción: Calcula el total de horas semanales por recurso a partir de una
+# matriz de 4 personas (Lunes a Viernes) y clasifica la jornada como
+# "Sobretiempo" (> 40 horas) o "Horario estándar" (<= 40 horas).
 def procesar_horas_semanales(matriz_horas):
     """
     Calcula el total de horas semanales por recurso y clasifica su jornada laboral.
